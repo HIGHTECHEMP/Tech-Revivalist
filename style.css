@@ -1,0 +1,289 @@
+@import url('https://googleapis.com');
+
+
+
+
+body{
+    padding: 0;
+    margin: 0;
+    background-color: #000;
+  font-family: monsterrat;
+}
+
+ .main-header{
+    display: flex;
+    padding: 10px 6%;
+    padding-top: 30px;
+    padding-bottom: 20px;
+    align-items: center;
+    background-color: orangered;
+ }
+ .h-logo{
+    margin-left: 10px;
+    font-size: 20px;
+ }
+ul{
+    display: flex;
+    list-style: none;
+}
+ul a{
+    text-decoration: none;
+    margin-right: 15px;
+    color: orangered;
+}
+    
+ul a:hover{
+    color: #fff;
+}
+.cent-container{
+    padding: 10px 10px;
+    
+     margin: auto;
+    background-color: black;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    border-radius: 30px;
+    justify-content: space-between;
+}
+.hero-section{
+    background-color: orangered;
+    padding: 10px 6%;
+}
+.button-container {
+  display: flex;
+  justify-content: flex-end; 
+ 
+}
+.get-btn{
+    background-color: #000;
+    padding: 20px 20px;
+    border-radius: 25px;
+    border: 1px solid orangered;
+}
+.get-btn a{
+    text-decoration: none;
+    font-size: 15px;
+    color: #fff;
+}
+.get-btn:hover{
+    background-color: orange;
+}
+.p-btn{
+    background-color:black ;
+    padding: 10px 15px;
+    border: 1px solid orangered;
+    border-radius: 25px;
+    
+}
+.p-btn a{
+    color: #fff;
+    font-size: 18px;
+    text-decoration: none;
+}
+.p-btn:hover{
+    background-color: darkorange;
+}
+
+.nxt-si {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;           
+  height: 30px;
+  background-color: #fff; 
+  color: #000;           
+  border-radius: 50%;   
+  margin-right: 10px;    
+  font-size: 18px;       
+}
+.about,.skills,.projects,.testimonials,.footer{
+    padding: 10px 6%;
+}
+.testimonials{
+    background-color: orangered;
+}
+
+.testimonials h2,h4{
+    text-align: center;
+}
+
+
+.skills {
+    padding: 10px 6%;
+   
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;      
+    justify-content: center;
+    gap: 40px;            
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-top: 30px;
+}
+
+.card {
+    position: relative;
+    
+    width: 30%; 
+    min-width: 280px;      
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 0px;
+    background-color: orangered;
+    border-radius: 25px;
+}
+
+.percent {
+    position: relative;
+    width: 150px;
+    height: 150px;
+}
+
+svg { 
+    position: relative;
+     width: 150px; 
+     height: 150px; 
+     transform: rotate(-90deg);
+ }
+svg circle {
+  width: 100%; height: 100%; fill: none;
+  stroke: #333; stroke-width: 10;
+  stroke-linecap: round; transform: translate(5px, 5px);
+}
+
+/* The animated ring */
+.progress-ring {
+  stroke: var(--clr);
+  stroke-dasharray: 440; /* Circumference (2 * pi * r) */
+  stroke-dashoffset: 440; /* Start hidden */
+  transition: stroke-dashoffset 2s ease-in-out;
+}
+
+.number {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.number h2 { 
+    font-size: 2.5rem; 
+    color: #fff; 
+}
+.text {
+    margin-top: 20px;
+    color: #000;
+    font-size: 22px;
+    text-align: center;
+    font-weight: 900;
+    width: 100%;
+}
+.tools-section{
+    margin-top: 50px;
+    padding: 10px 6%;
+}
+.tools-section h2{
+    margin-bottom: 60px;
+    text-align: center;
+}
+/* --- Icon Slider --- */
+.tools-slider {
+    overflow: hidden; /* Hides the icons outside the container */
+    width: 100%;
+    background: #000;
+    padding: 20px 0;
+}
+
+.tool-track {
+    display: flex;
+    width: max-content; /* Allows the track to be as wide as all icons combined */
+    animation: scroll 20s linear infinite; /* 'linear' is critical for a smooth, steady pace */
+}
+
+.tool-group {
+    display: flex;
+    align-items: center;
+}
+
+.tool-group img {
+    width: 80px;
+    height: auto;
+    margin: 0 40px; /* Consistent spacing between all icons */
+  
+}
+
+
+/* THE MAGIC: Move by exactly -50% to jump back invisibly */
+@keyframes scroll {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
+
+/* Optional: Pauses the slider when you hover over it */
+.tool-track:hover {
+    animation-play-state: paused;
+}
+
+
+/* --- Linear Progress Bars --- */
+.skills-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    padding: 10px 6%;
+    margin-top: 70px;
+}
+.skill-item { margin-bottom: 20px; }
+.skill-info {
+    display: flex;
+    justify-content: space-between;
+    color: #fff;
+    margin-bottom: 10px;
+}
+.progress-line {
+    height: 4px;
+    width: 100%;
+    background: #333;
+    position: relative;
+    border-radius: 10px;
+}
+.progress-line span {
+    height: 100%;
+    background: orangered; /* Static white or use JS for dynamic HSL */
+    position: absolute;
+    left: 0;
+    width: 0%; /* Animated via JS */
+    transition: width 2s cubic-bezier(1,0,0,1);
+}
+/* The "Dot" at the end of the line */
+.progress-line span::after {
+    content: '';
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 12px;
+    height: 12px;
+    background: #fff;
+    border-radius: 50%;
+    box-shadow: 0 0 10px #fff;
+}
+.footer-content a{
+    text-decoration: none;
+    color: #333;
+    font-size: large;
+
+}
+
+.cright{
+    text-align: center;
+}
+
+

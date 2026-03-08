@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Tech-Revivalist</title>
+   <link rel="stylesheet" href="style.css">
+   <link rel="icon" href="data:image/png;base64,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">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+</head>
+
+<body>
+<header class="main-header">
+    <div class="cent-container">
+   <span class="h-logo">TECH-REVIVALIST</span>
+ <nav>
+    <ul>
+        <li><a href="">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">skills</a></li>
+        <li><a href="#projects">projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+
+ </nav>
+</div>
+    
+</header>
+
+<section class="hero-section">
+        
+    <button class="get-btn"><a href="https://whatsapp.com/+2348155137318" target="_blank">GET YOUR PROJECT DONE</a></button>
+
+    <div class="button-container">
+    <button class="p-btn"><a href="#projects"><span class="nxt-si">&#10142;</span> view my works</a></button>
+</div>
+
+ 
+    
+</section>
+
+<section class="about" id="about">
+   <h2><span style="color: #fff;">HEY THERE, I'M JAYVEL</span></h2>
+</section>
+
+<section class="skills" id="skills">
+   <h2><span style="color: #fff; font-size: 40px;">SKILLS</span></h2>
+<div class="container">
+  <!-- Repeat this block for each rating -->
+  <div class="card">
+  <div class="percent">
+  <!-- We use 160 to prevent the stroke edges from clipping -->
+  <svg viewBox="0 0 160 160">
+    <circle cx="80" cy="80" r="70"></circle>
+    <circle cx="80" cy="80" r="70" class="progress-ring" data-percent="95" style="--clr: #04fc43;"></circle>
+  </svg>
+  <div class="number">
+    <h2>95<span>%</span></h2>
+  </div>
+</div>
+
+    <h2 class="text">GRAPHICS DESIGN</h2>
+  </div>
+
+
+
+  <!-- Repeat this block for each rating -->
+  <div class="card">
+  <div class="percent">
+  <!-- We use 160 to prevent the stroke edges from clipping -->
+  <svg viewBox="0 0 160 160">
+    <circle cx="80" cy="80" r="70"></circle>
+    <circle cx="80" cy="80" r="70" class="progress-ring" data-percent="93" style="--clr: #04fc43;"></circle>
+  </svg>
+  <div class="number">
+    <h2>93<span>%</span></h2>
+  </div>
+ </div>
+
+    <h2 class="text">VIDEOGRAPHY</h2>
+ 
+</div>
+
+
+  <!-- Repeat this block for each rating -->
+  <div class="card">
+  <div class="percent">
+  <!-- We use 160 to prevent the stroke edges from clipping -->
+  <svg viewBox="0 0 160 160">
+    <circle cx="80" cy="80" r="70"></circle>
+    <circle cx="80" cy="80" r="70" class="progress-ring" data-percent="95" style="--clr: #04fc43;"></circle>
+  </svg>
+  <div class="number">
+    <h2>95<span>%</span></h2>
+  </div>
+</div>
+
+    <h2 class="text">PHOTOGRAPHY</h2>
+  </div>
+
+
+
+  <!-- Repeat this block for each rating -->
+  <div class="card">
+  <div class="percent">
+  <!-- We use 160 to prevent the stroke edges from clipping -->
+  <svg viewBox="0 0 160 160">
+    <circle cx="80" cy="80" r="70"></circle>
+    <circle cx="80" cy="80" r="70" class="progress-ring" data-percent="90" style="--clr: #04fc43;"></circle>
+  </svg>
+  <div class="number">
+    <h2>90<span>%</span></h2>
+  </div>
+</div>
+
+    <h2 class="text">VIDEO EDITING</h2>
+  </div>
+
+
+
+  <!-- Repeat this block for each rating -->
+  <div class="card">
+  <div class="percent">
+  <!-- We use 160 to prevent the stroke edges from clipping -->
+  <svg viewBox="0 0 160 160">
+    <circle cx="80" cy="80" r="70"></circle>
+    <circle cx="80" cy="80" r="70" class="progress-ring" data-percent="87" style="--clr: #04fc43;"></circle>
+  </svg>
+  <div class="number">
+    <h2>30<span>%</span></h2>
+  </div>
+</div>
+
+    <h2 class="text">MARKETING &<br> DEMAND GENERATION</h2>
+  </div>
+  </div>
+
+</section>
+
+<section class="tools-section">
+    <h2><span style="color: #fff; font-size: 35px;">TOOLS AND MASTERY RATE</span></h2>
+    <!-- Tool Icons Slider -->
+ <div class="tools-slider">
+    <div class="tool-track">
+        <!-- Original Icons -->
+        <div class="tool-group">
+            <img src="figma.jpg" alt="Figma">
+            <img src="photoshop.jpg" alt="Webflow">
+            <img src="premier.jpg" alt="Framer">
+            <img src="capcut.jpg" alt="VS Code">
+            <img src="canva.jpg" alt="Shopify">
+        </div>
+       
+        <div class="tool-group" aria-hidden="true">
+            <img src="figma.jpg" alt="Figma">
+            <img src="photoshop.jpg" alt="Webflow">
+            <img src="premier.jpg" alt="Framer">
+            <img src="capcut.jpg" alt="VS Code">
+            <img src="canva.jpg" alt="Shopify">
+        </div>
+    </div>
+</div>
+
+
+    
+    <div class="skills-grid">
+        <div class="skill-item">
+            <div class="skill-info">
+                <span>Adobe Photoshop</span>
+                <span class="skill-val" data-target="90">0%</span>
+            </div>
+            <div class="progress-line" data-percent="90"><span></span></div>
+        </div>
+        
+        <div class="skill-item">
+            <div class="skill-info">
+                <span>Adobe premier pro</span>
+                <span class="skill-val" data-target="50">0%</span>
+            </div>
+            <div class="progress-line" data-percent="50"><span></span></div>
+        </div>
+
+         <div class="skill-item">
+            <div class="skill-info">
+                <span>Capcut</span>
+                <span class="skill-val" data-target="30">0%</span>
+            </div>
+            <div class="progress-line" data-percent="30"><span></span></div>
+        </div>
+
+         <div class="skill-item">
+            <div class="skill-info">
+                <span>Canva</span>
+                <span class="skill-val" data-target="60">0%</span>
+            </div>
+            <div class="progress-line" data-percent="60"><span></span></div>
+        </div>
+
+         <div class="skill-item">
+            <div class="skill-info">
+                <span>Figma</span>
+                <span class="skill-val" data-target="75">0%</span>
+            </div>
+            <div class="progress-line" data-percent="75"><span></span></div>
+        </div>
+
+    </div>
+</section>
+
+
+<section class="projects" id="projects">
+    <h2><span style="color: #fff;"> PROJECTS</span></h2>
+</section>
+
+<section class="testimonials">
+    <h2><span style="color: #fff;" >WHAT PEOPLE SAY</span></h2>
+    <h4><span style="color: #000; font-size: larger;">My works have been tested and trusted. Here are what people say; you can be one of them</span></h4>
+</section>
+
+<section class="footer" id="contact">
+    <div class="footer-content">
+    <h2><span style="color: #fff;">CONTACT</span></h2>
+       <p><a href="mailto:jayvelcreativestudio@gmail.com " target="_blank" ><span class="fa fa-envelope" style="font-size: 22px;"></span> jayvelcreativestudio@gmail.com</a></p>
+       <p><a href="tel:+2348155137318" target="_blank"><i class="fa fa-phone" style="font-size: 25px;"></i> +2348155137318</a></p>
+
+       <p><a href="https://whatsapp.com/+2348155137318" target="_blank"><i class="fa fa-whatsapp" style="font-size: 25px;"></i> +2348155137318</a></p>
+       <p><a href="https://instagram.com/@jayvelcreativeagency"><i class="fa fa-instagram" style="font-size: 25px;"></i> @jayvelcreativeagency</a></p>
+       
+      
+    </div>
+    <hr>
+     <p class="cright"><span style="color: #fff; ">Copyright: JayvelCreativeStudio. All Rights Reserved</span></p>
+</section>
+<script src="script.js"></script>
+</body>
+
+</html>
